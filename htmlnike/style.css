@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.jimg{
+    background-image: url(./images/Group\ 19.png);
+    width: 100%;
+    height: 378px;
+    top: 120px;
+    opacity: 1;
+    color: rgb(255, 255, 255);
+    
+}
+.jimg h1{
+    font-family: "Montserrat";
+    font-weight: 600px;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin-left: 60px;
+    padding-top: 103px;
+}
+.jimg p{
+    padding-top: 26px;
+    font-family: "Montserrat";
+    font-weight: 500px;
+    font-size: 24px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin-left: 60px;}
+.descontos{
+    background-color: #00AEFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    opacity: 1;
+
+}
+.descontos p{
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    font-weight: 500px;
+    padding: 10px;
+    font-family: "Montserrat";
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+.jshoes{
+background-color: #F9F9F9;
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+height: 60px;
+top: 60px;
+opacity: 1;
+
+}
+.jshoes p{
+    color: rgb(0, 0, 0);
+    font-family: "Montserrat";
+    font-weight: 600px;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #ffffff;
+
+  
+}
+h2{
+    padding-top: 69px;
+    color: #181818;
+    font-family: "Montserrat";
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 600px;
+    line-height: normal;
+}
+.subtitle{
+    padding-top: 17px;
+    color: #474747;
+    text-align: center;
+    font-family: "Montserrat";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500px;
+    line-height: normal;
+}
+article{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 415px;
+    height: 302px;
+    flex-shrink: 0;
+    background: #EBE9EA;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+footer{
+    
+    width: 100%;
+    height: 60px;
+    flex-shrink: 0;
+    background-color: #00AEFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer p{
+    color: #181818;
+    font-family: Montserrat;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+@media screen and (max-width: 768px) {
+    
+  
+    .jimg{
+        background-image: url(./images/Air-Jordan-1-Retro-High-OG-Wmns-TWIST-Feminino\ 1.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .jimg h1{
+    margin-left: 20px;
+    color: rgb(255, 255, 255);
+    }
+    .jimg p{
+    margin-left: 20px;
+    color: rgb(255, 255, 255);
+    }
+    
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap : 150px;
+    padding: 30px;
+}
+.esquerda{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background: #f9f9f9;
+    border-radius: 30px;
+    height: 780px;
+    width: 500px;
+    border-color: #ffffff;
+}
+.direita{
+    height: 780px;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    background: #ffffff;
+    font-family: "Montserrat";
+   
+}
+.tamanhos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    gap: 10px;
+    background-color: #EBE9EA;
+    width: 240px;
+    height: 40px;
+    gap: 35px;
+    
+}
+.XS{
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 40px;
+    background-color: #474747;
+}
+.L{
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #EBE9EA;
+    width: 60px;
+    height: 40px;
+}
+.art2{
+    height: 110px;
+    width: 180px;
+    background: #f7f7f7;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.art2-b{
+    height: 90px;
+    width: 180px;
+    background: #f1f1f1;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-color: #000000;
+    border: 2px solid black;
+}
+.pontos {
+    padding-top: 180px;
+}
+.grande{
+    padding-top: 300px;
+}
+.new{
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    height: 30px;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+}
+.title{
+    font-size: 60px;
+    font-weight: 600;
+}
+.Preço{
+    font-size: 40px;
+    font-weight: 600;
+    padding-top: 40px;
+}
+.men{
+    font-size: 20px;
+    font-weight: 500;
+    padding-top: 20px;
+    color: #e7e7e7;
+}
+
+.tenis{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.Size{
+    font-size: 18px;
+    font-weight: 500;
+    padding-bottom: 20px;
+}
+.Buttons{
+    display: flex;
+    justify-content: left;
+    gap: 20px;
+    align-items: center;
+    padding-top: 40px;
+}
+.add{
+    height: 50px;
+    width: 200px;
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+    font-size: 18px;
+}
+.fav{
+    height: 50px;
+    width: 200px;
+    border-radius: 10px;
+    color: black;
+    background-color: white;
+    font-size: 18px;
+    border-color: #F1f1f1;
+}
+.final{
+    padding-top: 40px;
+    font-size: 18px;
+    color: #000000;
+}
